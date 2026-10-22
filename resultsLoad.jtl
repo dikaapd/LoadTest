@@ -1,0 +1,101 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1792636503681,1510,[POST] Login,200,OK,Thread Group 1-1,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,1505,0,799
+1792636505218,476,[GET] Get User,200,OK,Thread Group 1-1,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,473,0,0
+1792636505697,227,[POST] Login,200,OK,Thread Group 1-1,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,227,0,0
+1792636505925,481,[GET] Get User,200,OK,Thread Group 1-1,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,481,0,0
+1792636506408,306,[POST] Login,200,OK,Thread Group 1-1,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,305,0,0
+1792636506716,406,[GET] Get User,200,OK,Thread Group 1-1,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,406,0,0
+1792636507124,306,[POST] Login,200,OK,Thread Group 1-1,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,305,0,0
+1792636507431,411,[GET] Get User,200,OK,Thread Group 1-1,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,410,0,0
+1792636507843,305,[POST] Login,200,OK,Thread Group 1-1,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,305,0,0
+1792636508149,408,[GET] Get User,200,OK,Thread Group 1-1,text,true,,993,318,2,2,https://belajar-bareng.onrender.com/api/users,408,0,0
+1792636508553,314,[POST] Login,200,OK,Thread Group 1-2,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,313,0,37
+1792636508868,413,[GET] Get User,200,OK,Thread Group 1-2,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,412,0,0
+1792636509282,300,[POST] Login,200,OK,Thread Group 1-2,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,300,0,0
+1792636509583,508,[GET] Get User,200,OK,Thread Group 1-2,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,508,0,0
+1792636510092,208,[POST] Login,200,OK,Thread Group 1-2,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,208,0,0
+1792636510301,409,[GET] Get User,200,OK,Thread Group 1-2,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,409,0,0
+1792636510711,312,[POST] Login,200,OK,Thread Group 1-2,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,310,0,0
+1792636511024,406,[GET] Get User,200,OK,Thread Group 1-2,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,405,0,0
+1792636511431,197,[POST] Login,200,OK,Thread Group 1-2,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,196,0,0
+1792636511629,408,[GET] Get User,200,OK,Thread Group 1-2,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,408,0,0
+1792636513553,256,[POST] Login,200,OK,Thread Group 1-3,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,256,0,38
+1792636513810,482,[GET] Get User,200,OK,Thread Group 1-3,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,481,0,0
+1792636514293,305,[POST] Login,200,OK,Thread Group 1-3,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,305,0,0
+1792636514599,408,[GET] Get User,200,OK,Thread Group 1-3,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,407,0,0
+1792636515008,310,[POST] Login,200,OK,Thread Group 1-3,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,310,0,0
+1792636515319,406,[GET] Get User,200,OK,Thread Group 1-3,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,406,0,0
+1792636515726,253,[POST] Login,200,OK,Thread Group 1-3,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,252,0,0
+1792636515980,403,[GET] Get User,200,OK,Thread Group 1-3,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,402,0,0
+1792636516384,263,[POST] Login,200,OK,Thread Group 1-3,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,263,0,0
+1792636516649,376,[GET] Get User,200,OK,Thread Group 1-3,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,376,0,0
+1792636518561,340,[POST] Login,200,OK,Thread Group 1-4,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,340,0,62
+1792636518903,511,[GET] Get User,200,OK,Thread Group 1-4,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,510,0,0
+1792636519415,306,[POST] Login,200,OK,Thread Group 1-4,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,306,0,0
+1792636519722,422,[GET] Get User,200,OK,Thread Group 1-4,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,422,0,0
+1792636520144,292,[POST] Login,200,OK,Thread Group 1-4,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,292,0,0
+1792636520437,408,[GET] Get User,200,OK,Thread Group 1-4,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,408,0,0
+1792636520845,313,[POST] Login,200,OK,Thread Group 1-4,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,309,0,0
+1792636521159,510,[GET] Get User,200,OK,Thread Group 1-4,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,510,0,0
+1792636521670,302,[POST] Login,200,OK,Thread Group 1-4,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,301,0,0
+1792636521973,408,[GET] Get User,200,OK,Thread Group 1-4,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,407,0,0
+1792636523553,364,[POST] Login,200,OK,Thread Group 1-5,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,364,0,48
+1792636523919,407,[GET] Get User,200,OK,Thread Group 1-5,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,406,0,0
+1792636524326,312,[POST] Login,200,OK,Thread Group 1-5,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,312,0,0
+1792636524639,506,[GET] Get User,200,OK,Thread Group 1-5,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,506,0,0
+1792636525146,242,[POST] Login,200,OK,Thread Group 1-5,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,242,0,0
+1792636525389,481,[GET] Get User,200,OK,Thread Group 1-5,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,480,0,0
+1792636525870,304,[POST] Login,200,OK,Thread Group 1-5,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,303,0,0
+1792636526175,508,[GET] Get User,200,OK,Thread Group 1-5,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,508,0,0
+1792636526684,310,[POST] Login,200,OK,Thread Group 1-5,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,310,0,0
+1792636526996,406,[GET] Get User,200,OK,Thread Group 1-5,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,404,0,0
+1792636528560,250,[POST] Login,200,OK,Thread Group 1-6,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,250,0,48
+1792636528812,379,[GET] Get User,200,OK,Thread Group 1-6,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,378,0,0
+1792636529192,201,[POST] Login,200,OK,Thread Group 1-6,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,200,0,0
+1792636529394,380,[GET] Get User,200,OK,Thread Group 1-6,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,379,0,0
+1792636529775,285,[POST] Login,200,OK,Thread Group 1-6,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,285,0,0
+1792636530063,412,[GET] Get User,200,OK,Thread Group 1-6,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,411,0,0
+1792636530476,302,[POST] Login,200,OK,Thread Group 1-6,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,302,0,0
+1792636530780,408,[GET] Get User,200,OK,Thread Group 1-6,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,407,0,0
+1792636531188,309,[POST] Login,200,OK,Thread Group 1-6,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,309,0,0
+1792636531498,405,[GET] Get User,200,OK,Thread Group 1-6,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,405,0,0
+1792636533564,394,[POST] Login,200,OK,Thread Group 1-7,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,394,0,46
+1792636533958,507,[GET] Get User,200,OK,Thread Group 1-7,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,506,0,0
+1792636534468,310,[POST] Login,200,OK,Thread Group 1-7,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,310,0,0
+1792636534780,502,[GET] Get User,200,OK,Thread Group 1-7,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,502,0,0
+1792636535283,307,[POST] Login,200,OK,Thread Group 1-7,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,306,0,0
+1792636535591,515,[GET] Get User,200,OK,Thread Group 1-7,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,515,0,0
+1792636536107,408,[POST] Login,200,OK,Thread Group 1-7,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,408,0,0
+1792636536516,406,[GET] Get User,200,OK,Thread Group 1-7,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,406,0,0
+1792636536923,305,[POST] Login,200,OK,Thread Group 1-7,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,305,0,0
+1792636537229,409,[GET] Get User,200,OK,Thread Group 1-7,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,409,0,0
+1792636538558,416,[POST] Login,200,OK,Thread Group 1-8,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,416,0,95
+1792636538975,404,[GET] Get User,200,OK,Thread Group 1-8,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,404,0,0
+1792636539380,307,[POST] Login,200,OK,Thread Group 1-8,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,307,0,0
+1792636539688,407,[GET] Get User,200,OK,Thread Group 1-8,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,407,0,0
+1792636540096,312,[POST] Login,200,OK,Thread Group 1-8,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,312,0,0
+1792636540409,507,[GET] Get User,200,OK,Thread Group 1-8,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,506,0,0
+1792636540917,307,[POST] Login,200,OK,Thread Group 1-8,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,307,0,0
+1792636541225,394,[GET] Get User,200,OK,Thread Group 1-8,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,394,0,0
+1792636541620,222,[POST] Login,200,OK,Thread Group 1-8,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,220,0,0
+1792636541843,395,[GET] Get User,200,OK,Thread Group 1-8,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,394,0,0
+1792636543571,315,[POST] Login,200,OK,Thread Group 1-9,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,315,0,47
+1792636543888,415,[GET] Get User,200,OK,Thread Group 1-9,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,414,0,0
+1792636544305,231,[POST] Login,200,OK,Thread Group 1-9,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,230,0,0
+1792636544537,431,[GET] Get User,200,OK,Thread Group 1-9,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,431,0,0
+1792636544969,250,[POST] Login,200,OK,Thread Group 1-9,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,250,0,0
+1792636545220,798,[GET] Get User,200,OK,Thread Group 1-9,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,798,0,0
+1792636546019,216,[POST] Login,200,OK,Thread Group 1-9,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,214,0,0
+1792636546236,387,[GET] Get User,200,OK,Thread Group 1-9,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,387,0,0
+1792636546624,216,[POST] Login,200,OK,Thread Group 1-9,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,216,0,0
+1792636546841,376,[GET] Get User,200,OK,Thread Group 1-9,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,375,0,0
+1792636548558,297,[POST] Login,200,OK,Thread Group 1-10,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,296,0,66
+1792636548857,370,[GET] Get User,200,OK,Thread Group 1-10,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,369,0,0
+1792636549228,233,[POST] Login,200,OK,Thread Group 1-10,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,233,0,0
+1792636549462,378,[GET] Get User,200,OK,Thread Group 1-10,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,377,0,0
+1792636549840,292,[POST] Login,200,OK,Thread Group 1-10,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,292,0,0
+1792636550133,409,[GET] Get User,200,OK,Thread Group 1-10,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,409,0,0
+1792636550543,316,[POST] Login,200,OK,Thread Group 1-10,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,316,0,0
+1792636550860,406,[GET] Get User,200,OK,Thread Group 1-10,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,406,0,0
+1792636551267,298,[POST] Login,200,OK,Thread Group 1-10,text,true,,673,247,1,1,https://belajar-bareng.onrender.com/api/login,298,0,0
+1792636551566,515,[GET] Get User,200,OK,Thread Group 1-10,text,true,,993,318,1,1,https://belajar-bareng.onrender.com/api/users,515,0,0
