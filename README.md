@@ -52,13 +52,15 @@ Requirements: Java 8 or newer and Apache JMeter 5.6 with `jmeter` on your `PATH`
 
 ```bash
 # Linux or macOS
-./run-test.sh                      # uses the public demo account
+./run-test.sh                      # uses API_USERNAME / API_PASSWORD, or the demo account
 ./run-test.sh myuser mypassword    # or your own account
 
 # Windows
 run-test.bat
 run-test.bat myuser mypassword
 ```
+
+Without arguments, both scripts use the `API_USERNAME` and `API_PASSWORD` environment variables if they are set (the same names as in [API-Automation](https://github.com/dikaapd/API-Automation)), and otherwise the demo account.
 
 Each run writes its results and dashboard to `results/<date-time>/` (ignored by Git). To run JMeter by hand:
 
