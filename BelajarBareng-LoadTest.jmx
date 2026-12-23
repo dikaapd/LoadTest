@@ -38,8 +38,8 @@
               <elementProp name="" elementType="HTTPArgument">
                 <boolProp name="HTTPArgument.always_encode">false</boolProp>
                 <stringProp name="Argument.value">{&#xd;
-	&quot;username&quot; : &quot;admin&quot;,&#xd;
-	&quot;password&quot; : &quot;admin&quot;&#xd;
+	&quot;username&quot; : &quot;${__P(username,admin)}&quot;,&#xd;
+	&quot;password&quot; : &quot;${__P(password,admin)}&quot;&#xd;
 }&#xd;
 </stringProp>
                 <stringProp name="Argument.metadata">=</stringProp>
