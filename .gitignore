@@ -1,0 +1,4 @@
+results/
+jmeter.log
+*.log
+.DS_Store

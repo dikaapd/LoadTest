@@ -1,58 +1,75 @@
-# Load Test API Belajar Bareng dengan Apache JMeter
+# Load Test: Belajar Bareng API with Apache JMeter
 
-Project load test untuk API **https://belajar-bareng.onrender.com** menggunakan Apache JMeter 5.6.x.
-Skenario: login (POST) untuk mengambil token, lalu token dipakai pada request Get User (GET).
+Load test for the **Belajar Bareng** REST API (`https://belajar-bareng.onrender.com`) with Apache JMeter 5.6. Each virtual user logs in, extracts the bearer token from the response, and calls **Get User** with that token.
 
-## Skenario Pengujian
+## Results (sample run, 22 October 2026)
 
-| Item | Nilai |
-|---|---|
-| Virtual User (VU) | 10 |
-| Ramp-up | 50 detik (VU naik bertahap, 1 VU tiap ±5 detik, sampai 10 VU aktif) |
-| GET per VU | 5 request (loop count = 5) |
-| Total GET | 10 x 5 = 50 request |
-| Login | 1x per VU (Once Only Controller) -> total 10 request POST |
+| Request | Samples | Errors | Average | Min | Max | 90th percentile |
+| --- | --- | --- | --- | --- | --- | --- |
+| `[POST] Login` | 50 | 0% | 315 ms | 197 ms | 1,510 ms | 340 ms |
+| `[GET] Get User` | 50 | 0% | 438 ms | 370 ms | 798 ms | 508 ms |
+| **Total** | **100** | **0%** | **376 ms** | 197 ms | 1,510 ms | 507 ms |
 
-### Alur
-1. `[POST] /api/login`, body JSON `{"email": "...", "password": "..."}`.
-2. **JSON Extractor** mengambil token dari response (`$..token`) ke variabel `${token}`.
-3. `[GET] /api/users` dengan header `Authorization: Bearer ${token}`, diulang 5x per VU.
+Throughput was about **2.1 requests per second** over a 48-second run. The one slow login (1.5 s) was the first request, while the free Render instance was waking up.
 
-### Validasi
-- **Response Assertion - HTTP Status Code = 200** pada POST Login dan GET Get User.
+The full HTML dashboard (APDEX, response time over time, throughput) is in [`sample-run/report/`](sample-run/report/). Download the repo and open `sample-run/report/index.html` in a browser.
 
-## Struktur Repo
+## Test design
+
+| Setting | Value |
+| --- | --- |
+| Virtual users | 10 |
+| Ramp-up | 50 seconds (one new user about every 5 seconds) |
+| Iterations per user | 5 |
+| Requests per iteration | `POST /api/login`, then `GET /api/users` |
+| Total requests | 10 users × 5 iterations × 2 requests = 100 |
+
+### Flow
+
+1. `[POST] /api/login` with a JSON body `{"username": "...", "password": "..."}`.
+2. A **JSON Extractor** saves the token (`$..token`) into `${token}`.
+3. `[GET] /api/users` with the header `Authorization: Bearer ${token}`.
+
+### Assertions
+
+- **Response Assertion**: HTTP status code is `200` for both requests.
+
+## Project structure
 
 ```
-.
-├── BelajarBareng-LoadTest.jmx   # Test plan JMeter
-├── run-test.sh / run-test.bat   # Skrip run + generate report
-├── report/                      # HTML Dashboard Report hasil run
-└── README.md
+LoadTest/
+├── BelajarBareng-LoadTest.jmx   # JMeter test plan
+├── run-test.sh                  # Run on Linux or macOS
+├── run-test.bat                 # Run on Windows
+└── sample-run/
+    ├── results.jtl              # Raw results of the sample run
+    └── report/                  # HTML dashboard of the sample run
 ```
 
-## Prasyarat
-- Java 8+ dan Apache JMeter 5.6.x (`jmeter` ada di PATH)
-- Akun yang valid di API Belajar Bareng
+## How to run
 
-## Cara Menjalankan
-
-Kredensial tidak ditulis di file .jmx, tapi diberikan lewat parameter:
+Requirements: Java 8 or newer and Apache JMeter 5.6 with `jmeter` on your `PATH`.
 
 ```bash
-# Linux/Mac
-./run-test.sh email@kamu.com passwordkamu
+# Linux or macOS
+./run-test.sh                      # uses the public demo account
+./run-test.sh myuser mypassword    # or your own account
 
 # Windows
-run-test.bat email@kamu.com passwordkamu
-
-# atau manual
-jmeter -n -t BelajarBareng-LoadTest.jmx -Jemail=email@kamu.com -Jpassword=passwordkamu -l results.jtl -e -o report
+run-test.bat
+run-test.bat myuser mypassword
 ```
 
-Buka `report/index.html` di browser untuk melihat dashboard (APDEX, response time, throughput, error, dll).
-Untuk mengubah beban, edit Thread Group (Number of Threads, Ramp-up, Loop Count) di JMeter GUI.
+Each run writes its results and dashboard to `results/<date-time>/` (ignored by Git). To run JMeter by hand:
 
-## Catatan
-- Server di Render (free tier) bisa *cold start*, jadi request pertama mungkin lambat. Jalankan sekali dulu untuk "membangunkan" server.
-- Jika field body login atau path JSON token di API berbeda, sesuaikan sampler `[POST] Login` dan `Extract Token`.
+```bash
+jmeter -n -t BelajarBareng-LoadTest.jmx -Jusername=admin -Jpassword=admin \
+  -l results/results.jtl -e -o results/report
+```
+
+Credentials are read from the `username` and `password` JMeter properties, so they are not hard-coded in the test plan. To change the load, edit the Thread Group (number of threads, ramp-up, loop count) in the JMeter GUI.
+
+## Related projects
+
+- [API-Automation](https://github.com/dikaapd/API-Automation): functional tests for the same API
+- [QA portfolio overview](https://github.com/dikaapd)
