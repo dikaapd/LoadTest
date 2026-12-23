@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
 # Run the JMeter load test in non-GUI mode and build the HTML dashboard.
 # Usage: ./run-test.sh [username] [password]
-# Defaults to the public demo account of the Belajar Bareng API.
+# Without arguments it uses the API_USERNAME and API_PASSWORD environment
+# variables, then the demo account.
 set -euo pipefail
 
-USERNAME="${1:-admin}"
-PASSWORD="${2:-admin}"
+USERNAME="${1:-${API_USERNAME:-admin}}"
+PASSWORD="${2:-${API_PASSWORD:-admin}}"
 STAMP="$(date +%Y%m%d-%H%M%S)"
 OUT_DIR="results/${STAMP}"
 
